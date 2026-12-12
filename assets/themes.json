@@ -1,0 +1,82 @@
+{
+  "app_version": "1.0.0",
+  "default_theme": "anime_doraemon",
+  "themes": [
+    {
+      "id": "anime_doraemon",
+      "name": "哆啦A梦",
+      "en": "Doraemon",
+      "desc": "蓝白机身 · 红项圈编号 · 铃铛黄标记",
+      "accent": "#0F9FE8",
+      "code": "duolaameng",
+      "samples": [
+        "哆啦A梦",
+        "铜锣烧",
+        "任意门",
+        "竹蜻蜓",
+        "四次元口袋"
+      ],
+      "preview_light": "color_scheme_anime_doraemon.png",
+      "preview_dark": "color_scheme_anime_doraemon_dark.png",
+      "gui_light": "gui_anime_doraemon.png",
+      "gui_dark": "gui_anime_doraemon_dark.png"
+    },
+    {
+      "id": "anime_inuyasha",
+      "name": "犬夜叉",
+      "en": "Inuyasha",
+      "desc": "火鼠裘红 · 白衣底色 · 铁碎牙金标记",
+      "accent": "#C0392B",
+      "code": "quanyecha",
+      "samples": [
+        "犬夜叉",
+        "铁碎牙",
+        "四魂之玉",
+        "戈薇",
+        "风之伤"
+      ],
+      "preview_light": "color_scheme_anime_inuyasha.png",
+      "preview_dark": "color_scheme_anime_inuyasha_dark.png",
+      "gui_light": "gui_anime_inuyasha.png",
+      "gui_dark": "gui_anime_inuyasha_dark.png"
+    },
+    {
+      "id": "anime_conan",
+      "name": "柯南",
+      "en": "Conan",
+      "desc": "西装蓝 · 蝴蝶结红编号 · 真相只有一个",
+      "accent": "#1E5AA8",
+      "code": "kenan",
+      "samples": [
+        "柯南",
+        "新一",
+        "真相只有一个",
+        "毛利兰",
+        "少年侦探团"
+      ],
+      "preview_light": "color_scheme_anime_conan.png",
+      "preview_dark": "color_scheme_anime_conan_dark.png",
+      "gui_light": "gui_anime_conan.png",
+      "gui_dark": "gui_anime_conan_dark.png"
+    },
+    {
+      "id": "anime_pandalian",
+      "name": "魔豆传奇",
+      "en": "Pandalian",
+      "desc": "熊猫黑白 · 魔豆绿 · 嫩芽标记",
+      "accent": "#3E9B4F",
+      "code": "modouchuanqi",
+      "samples": [
+        "魔豆传奇",
+        "魔豆",
+        "熊猫",
+        "豆豆",
+        "发芽"
+      ],
+      "preview_light": "color_scheme_anime_pandalian.png",
+      "preview_dark": "color_scheme_anime_pandalian_dark.png",
+      "gui_light": "gui_anime_pandalian.png",
+      "gui_dark": "gui_anime_pandalian_dark.png"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+name: build
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  windows:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-go@v5
+        with:
+          go-version: "1.27"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install pillow
+      - name: fetch rime-ice
+        run: git clone --depth 1 https://github.com/iDvel/rime-ice vendor/rime-ice
+      - name: generate assets
+        run: |
+          python tools/gen_assets.py
+          python tools/prepare_embed.py
+      - name: build
+        working-directory: app
+        run: |
+          go install github.com/tc-hib/go-winres@latest
+          go-winres make
+          go build -trimpath -ldflags "-s -w -H windowsgui" -o ../dist/RimeAnimeThemes.exe .
+      - uses: actions/upload-artifact@v4
+        with:
+          name: RimeAnimeThemes
+          path: dist/RimeAnimeThemes.exe

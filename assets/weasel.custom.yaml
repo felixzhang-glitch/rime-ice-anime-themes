@@ -1,0 +1,180 @@
+# ====================================================================
+#  雾凇拼音 · 卡通主题包  rime-ice-anime-themes v1.0.0
+#  本文件由「卡通主题管理器」生成与维护，请勿手动改动结构
+#  切换主题：修改下方 style/color_scheme 与 style/color_scheme_dark
+#  如需自定义其他样式，建议另建 weasel.custom.yaml 之外的补丁前先备份
+# ====================================================================
+patch:
+  style/color_scheme: anime_doraemon
+  style/color_scheme_dark: anime_doraemon_dark
+  style/horizontal: true
+  style/inline_preedit: true
+  style/layout/border_width: 2
+  style/layout/corner_radius: 8
+  style/layout/round_corner: 8
+  style/layout/candidate_spacing: 14
+  style/layout/hilite_padding: 8
+  style/layout/shadow_radius: 6
+  style/layout/shadow_offset_x: 0
+  style/layout/shadow_offset_y: 2
+
+  preset_color_schemes/anime_doraemon:
+    name: "哆啦A梦／Doraemon · 浅色"
+    author: "felixzhang-glitch <github.com/felixzhang-glitch/rime-ice-anime-themes>"
+    back_color: 0xFFFFFF
+    border_color: 0xE89F0F
+    text_color: 0xB86F0B
+    candidate_text_color: 0x3D3124
+    label_color: 0x1200E6
+    comment_text_color: 0xA69885
+    hilited_text_color: 0xB86F0B
+    hilited_back_color: 0xFCEFD9
+    hilited_candidate_text_color: 0xFFFFFF
+    hilited_candidate_back_color: 0xE89F0F
+    hilited_label_color: 0xFFFFFF
+    hilited_comment_text_color: 0xFFF7EA
+    hilited_mark_color: 0x18C5F5
+    candidate_back_color: 0xFFFFFF
+    shadow_color: 0x3020170F
+    candidate_shadow_color: 0x00000000
+    hilited_candidate_shadow_color: 0x00000000
+  preset_color_schemes/anime_doraemon_dark:
+    name: "哆啦A梦／Doraemon · 深色"
+    author: "felixzhang-glitch <github.com/felixzhang-glitch/rime-ice-anime-themes>"
+    back_color: 0x2B2114
+    border_color: 0xF5B32F
+    text_color: 0xFFD07F
+    candidate_text_color: 0xFAF2E6
+    label_color: 0x8A7AFF
+    comment_text_color: 0xA8977E
+    hilited_text_color: 0xFFDB9F
+    hilited_back_color: 0x4D3A1D
+    hilited_candidate_text_color: 0xFFFFFF
+    hilited_candidate_back_color: 0xE89F0F
+    hilited_label_color: 0xFFFFFF
+    hilited_comment_text_color: 0xFFF7EA
+    hilited_mark_color: 0x18C5F5
+    candidate_back_color: 0x2B2114
+    shadow_color: 0x5020170F
+    candidate_shadow_color: 0x00000000
+    hilited_candidate_shadow_color: 0x00000000
+  preset_color_schemes/anime_inuyasha:
+    name: "犬夜叉／Inuyasha · 浅色"
+    author: "felixzhang-glitch <github.com/felixzhang-glitch/rime-ice-anime-themes>"
+    back_color: 0xFCFDFF
+    border_color: 0x2B39C0
+    text_color: 0x202B8E
+    candidate_text_color: 0x2A2B3B
+    label_color: 0x2B39C0
+    comment_text_color: 0x8E93A2
+    hilited_text_color: 0x202B8E
+    hilited_back_color: 0xDCE1F7
+    hilited_candidate_text_color: 0xFFFFFF
+    hilited_candidate_back_color: 0x2B39C0
+    hilited_label_color: 0xDEE3FF
+    hilited_comment_text_color: 0xDEE3FF
+    hilited_mark_color: 0x17A0D4
+    candidate_back_color: 0xFCFDFF
+    shadow_color: 0x3020170F
+    candidate_shadow_color: 0x00000000
+    hilited_candidate_shadow_color: 0x00000000
+  preset_color_schemes/anime_inuyasha_dark:
+    name: "犬夜叉／Inuyasha · 深色"
+    author: "felixzhang-glitch <github.com/felixzhang-glitch/rime-ice-anime-themes>"
+    back_color: 0x151723
+    border_color: 0x3C4CE7
+    text_color: 0x8A9AFF
+    candidate_text_color: 0xE4E7F2
+    label_color: 0x7A8AFF
+    comment_text_color: 0x81879C
+    hilited_text_color: 0xA6B3FF
+    hilited_back_color: 0x20233A
+    hilited_candidate_text_color: 0xFFFFFF
+    hilited_candidate_back_color: 0x2B39C0
+    hilited_label_color: 0xDEE3FF
+    hilited_comment_text_color: 0xDEE3FF
+    hilited_mark_color: 0x0FC4F1
+    candidate_back_color: 0x151723
+    shadow_color: 0x5020170F
+    candidate_shadow_color: 0x00000000
+    hilited_candidate_shadow_color: 0x00000000
+  preset_color_schemes/anime_conan:
+    name: "柯南／Conan · 浅色"
+    author: "felixzhang-glitch <github.com/felixzhang-glitch/rime-ice-anime-themes>"
+    back_color: 0xFFFFFF
+    border_color: 0xA85A1E
+    text_color: 0x743C12
+    candidate_text_color: 0x3F2B1C
+    label_color: 0x2F2FD3
+    comment_text_color: 0x9C8671
+    hilited_text_color: 0x743C12
+    hilited_back_color: 0xF7E8DC
+    hilited_candidate_text_color: 0xFFFFFF
+    hilited_candidate_back_color: 0xA85A1E
+    hilited_label_color: 0xFFFFFF
+    hilited_comment_text_color: 0xFAEDE3
+    hilited_mark_color: 0x2F2FD3
+    candidate_back_color: 0xFFFFFF
+    shadow_color: 0x3020170F
+    candidate_shadow_color: 0x00000000
+    hilited_candidate_shadow_color: 0x00000000
+  preset_color_schemes/anime_conan_dark:
+    name: "柯南／Conan · 深色"
+    author: "felixzhang-glitch <github.com/felixzhang-glitch/rime-ice-anime-themes>"
+    back_color: 0x291B12
+    border_color: 0xD8864A
+    text_color: 0xEEB88F
+    candidate_text_color: 0xF6EDE6
+    label_color: 0x727BFF
+    comment_text_color: 0xAB927E
+    hilited_text_color: 0xF5CBA9
+    hilited_back_color: 0x50301D
+    hilited_candidate_text_color: 0xFFFFFF
+    hilited_candidate_back_color: 0xA85A1E
+    hilited_label_color: 0xFFFFFF
+    hilited_comment_text_color: 0xFAEDE3
+    hilited_mark_color: 0x727BFF
+    candidate_back_color: 0x291B12
+    shadow_color: 0x5020170F
+    candidate_shadow_color: 0x00000000
+    hilited_candidate_shadow_color: 0x00000000
+  preset_color_schemes/anime_pandalian:
+    name: "魔豆传奇／Pandalian · 浅色"
+    author: "felixzhang-glitch <github.com/felixzhang-glitch/rime-ice-anime-themes>"
+    back_color: 0xFFFFFF
+    border_color: 0x327D2E
+    text_color: 0x285B1E
+    candidate_text_color: 0x2A3124
+    label_color: 0x327D2E
+    comment_text_color: 0x728A7C
+    hilited_text_color: 0x285B1E
+    hilited_back_color: 0xE4F2E2
+    hilited_candidate_text_color: 0xFFFFFF
+    hilited_candidate_back_color: 0x4F9B3E
+    hilited_label_color: 0xFFFFFF
+    hilited_comment_text_color: 0xF0F8EF
+    hilited_mark_color: 0x4AC38B
+    candidate_back_color: 0xFFFFFF
+    shadow_color: 0x3020170F
+    candidate_shadow_color: 0x00000000
+    hilited_candidate_shadow_color: 0x00000000
+  preset_color_schemes/anime_pandalian_dark:
+    name: "魔豆传奇／Pandalian · 深色"
+    author: "felixzhang-glitch <github.com/felixzhang-glitch/rime-ice-anime-themes>"
+    back_color: 0x171F15
+    border_color: 0x50AF4C
+    text_color: 0xA7D6A5
+    candidate_text_color: 0xE8F0E8
+    label_color: 0x4AC38B
+    comment_text_color: 0x78927E
+    hilited_text_color: 0xBBE0B9
+    hilited_back_color: 0x2A3922
+    hilited_candidate_text_color: 0xFFFFFF
+    hilited_candidate_back_color: 0x327D2E
+    hilited_label_color: 0xFFFFFF
+    hilited_comment_text_color: 0xF0F8EF
+    hilited_mark_color: 0x39DCCD
+    candidate_back_color: 0x171F15
+    shadow_color: 0x5020170F
+    candidate_shadow_color: 0x00000000
+    hilited_candidate_shadow_color: 0x00000000

@@ -1,0 +1,7 @@
+vendor/
+app/core/embedded/
+app/*.syso
+dist/
+tools/fonts/
+__pycache__/
+*.pyc
